@@ -6,7 +6,7 @@
 
 ## Linux desde la práctica
 
-Soy **N3ruk**, administrador cloud y entusiasta de Linux en Madrid. En noviembre de 2026 pasé a la administración cloud tras siete años en soporte técnico. Creo utilidades de escritorio y herramientas de gaming a partir de problemas que encuentro en mi día a día: configurar una sesión de juego, simplificar las opciones de lanzamiento de Steam o preparar una biblioteca de PS2.
+Soy **N3ruk**, administrador cloud y entusiasta de Linux en Madrid, con siete años de experiencia en soporte técnico. Creo utilidades de escritorio y herramientas de gaming a partir de problemas que encuentro en mi día a día: configurar una sesión de juego, simplificar las opciones de lanzamiento de Steam o preparar una biblioteca de PS2.
 
 La mayoría de mis proyectos conectan tecnologías existentes mediante una interfaz gráfica centrada en una tarea. El objetivo es sencillo: **menos tiempo configurando y más tiempo usando tu equipo.**
 
