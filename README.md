@@ -6,7 +6,7 @@
 
 ## A practical approach to Linux
 
-I'm **N3ruk**, a Linux enthusiast based in Madrid with a background in IT support. I build desktop utilities and gaming tools around problems I run into myself: configuring a gaming session, making a Steam launch command easier to manage, or getting a PS2 library ready to use.
+I'm **N3ruk**, a cloud administrator and Linux enthusiast based in Madrid. I moved into cloud administration in November 2026 after seven years in IT support. I build desktop utilities and gaming tools around problems I run into myself: configuring a gaming session, making a Steam launch command easier to manage, or getting a PS2 library ready to use.
 
 Most of my projects connect existing technologies through a focused graphical interface. The goal is simple: **less setup friction, more time using your system.**
 
